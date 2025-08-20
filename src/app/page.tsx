@@ -11,6 +11,7 @@ export default function Home(): JSX.Element {
   // } else {
   //   page = "/account";
   // }
+  //a
   const router = useRouter();
   useEffect(() => {
     router.push("/dashboard");
